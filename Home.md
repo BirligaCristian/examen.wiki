@@ -14,6 +14,10 @@ Rolurile membrilor echipei:
 6. Dînga Andrei - analist
 7. Gîrlea Ion - consultant
 
+Imaginea arhitecturală
+![image](https://user-images.githubusercontent.com/98903786/161908681-56ef0c21-da4c-45fa-b60c-d703cc3180a9.png)
+
+
 
 
 
